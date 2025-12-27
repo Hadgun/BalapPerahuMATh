@@ -2,25 +2,30 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Perahu Balap Matematika - Game Edukasi Pecahan untuk Anak SMP">
+    <meta name="keywords" content="game, edukasi, matematika, pecahan, SMP, perahu">
+    <meta name="theme-color" content="#87CEEB">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Perahu Balap Matematika</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="gameContainer">
-        <canvas id="gameCanvas"></canvas>
-        <input type="text" id="nameInput" placeholder="Masukkan nama kamu" maxlength="15">
-        <div id="uiLayer"></div>
-    </div>
+    <main id="gameContainer" role="main">
+        <canvas id="gameCanvas" role="img" aria-label="Game canvas untuk Perahu Balap Matematika"></canvas>
+        <input type="text" id="nameInput" placeholder="Masukkan nama kamu" maxlength="15" autocomplete="off" aria-label="Input nama pemain">
+        <div id="uiLayer" role="region" aria-live="polite" aria-label="UI interaktif game"></div>
+    </main>
 
-    <!-- Suara (pastikan file ada di assets/sound/) -->
-    <audio id="splashSound" src="assets/sound/splash.wav" preload="auto"></audio>
-    <audio id="paddleSound" src="assets/sound/paddle_hit.wav" preload="auto"></audio>
-    <audio id="wrongSound" src="assets/sound/error_buzz.wav" preload="auto"></audio>
-    <audio id="cheerSound" src="assets/sound/cheer_crowd.wav" preload="auto"></audio>
-    <audio id="waterLoop" loop src="assets/sound/water_ambient.wav" preload="auto"></audio>
-    <audio id="confettiSound" src="assets/sound/confetti_pop.wav" preload="auto"></audio>
+    <!-- Audio untuk game (pastikan file ada di assets/sound/) -->
+    <audio id="splashSound" src="assets/sound/splash.wav.mp3" preload="auto"></audio>
+    <audio id="paddleSound" src="assets/sound/paddle_hit.wav.mp3" preload="auto"></audio>
+    <audio id="wrongSound" src="assets/sound/error_buzz.wav.wav" preload="auto"></audio>
+    <audio id="cheerSound" src="assets/sound/cheer_crowd.wav.mp3" preload="auto"></audio>
+    <audio id="waterLoop" loop src="assets/sound/water_ambient.wav.wav" preload="auto"></audio>
+    <audio id="confettiSound" src="assets/sound/confetti_pop.wav.wav" preload="auto"></audio>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
