@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perahu Balap Matematika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        <input type="text" id="nameInput" placeholder="Masukkan nama kamu" maxlength="15">
+        <div id="uiLayer"></div>
+    </div>
+
+    <!-- Suara (pastikan file ada di assets/sound/) -->
+    <audio id="splashSound" src="assets/sound/splash.wav" preload="auto"></audio>
+    <audio id="paddleSound" src="assets/sound/paddle_hit.wav" preload="auto"></audio>
+    <audio id="wrongSound" src="assets/sound/error_buzz.wav" preload="auto"></audio>
+    <audio id="cheerSound" src="assets/sound/cheer_crowd.wav" preload="auto"></audio>
+    <audio id="waterLoop" loop src="assets/sound/water_ambient.wav" preload="auto"></audio>
+    <audio id="confettiSound" src="assets/sound/confetti_pop.wav" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
